@@ -21,7 +21,8 @@ How the excuse is built:
 * Revised once before this rewrite: an earlier draft
   blamed a manager's update; making the narrator the
   author of the change is funnier and more honest.
-* Gate is 280 characters. The line fits, untrimmed.
+* Gate is 280 characters; at 188 the line leaves room
+  for the boss to reply, which is part of the strategy.
 """
 import hashlib
 import json
